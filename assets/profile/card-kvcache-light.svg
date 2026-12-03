@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="272" viewBox="0 0 580 272" role="img" aria-label="LAB 24 — KV Cache, PagedAttention &amp; vLLM">
+  <defs>
+    <radialGradient id="cglow-kvcache-light" cx="92%" cy="10%" r="58%">
+      <stop offset="0%" stop-color="#6d28d9" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#6d28d9" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="cclip-kvcache-light">
+      <rect x="1" y="1" width="578" height="270" rx="18" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+    @keyframes cPulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes cFlow { from { stroke-dashoffset: 32; } to { stroke-dashoffset: 0; } }
+    .c-pulse { animation: cPulse 2.2s ease-in-out infinite; }
+    .c-flow { stroke-dasharray: 4 4; animation: cFlow 1.5s linear infinite; }
+    
+  </style>
+
+  <g clip-path="url(#cclip-kvcache-light)">
+    <rect x="0" y="0" width="580" height="272" fill="#fffaf3" />
+    <rect x="0" y="0" width="580" height="272" fill="url(#cglow-kvcache-light)" />
+
+    <!-- Top Metadata Header -->
+    <circle cx="24" cy="25" r="3.5" fill="#6d28d9" class="c-pulse" />
+    <text x="35" y="29" class="mono" font-size="10.5" font-weight="800" letter-spacing="0.9" fill="#6d28d9">LAB 24 · AI &amp; ML</text>
+
+    <!-- FREE Badge + Difficulty -->
+    <rect x="444" y="14" width="52" height="20" rx="10" fill="#e2f7ee" stroke="#9ad8be" stroke-width="1" />
+    <text x="470" y="27.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="800" fill="#047857">FREE</text>
+    <rect x="502" y="14" width="60" height="20" rx="10" fill="#ffffff" stroke="#e3d6c6" stroke-width="1" />
+    <text x="532" y="27.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#62564b">ADVANCED</text>
+
+    <!-- Embedded Live Animated Simulator Canvas (x=18, y=44, w=544, h=132) -->
+    <rect x="18" y="44" width="544" height="132" rx="12" fill="#f7efe4" stroke="#e3d6c6" stroke-width="1" />
+    <g transform="translate(18, 44)">
+      
+      <!-- Left: Logical Token Blocks -->
+      <text x="18" y="22" class="mono" font-size="9.5" font-weight="700" fill="#62564b">LOGICAL KV BLOCKS</text>
+      <rect x="18" y="32" width="112" height="24" rx="6" fill="#fce9db" stroke="#c65316" stroke-width="1.2" />
+      <text x="74" y="47.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#c65316">Sys Prompt [0]</text>
+      <rect x="18" y="62" width="112" height="24" rx="6" fill="#e4f2fb" stroke="#0369a1" stroke-width="1.2" />
+      <text x="74" y="77.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#0369a1">Req A · Tok 1-16</text>
+      <rect x="18" y="92" width="112" height="24" rx="6" fill="#f1ebfe" stroke="#6d28d9" stroke-width="1.2" />
+      <text x="74" y="107.5" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#6d28d9">Req B · Tok 1-16</text>
+
+      <!-- PagedAttention Pointer Arcs -->
+      <path d="M 130 44 C 175 44, 185 44, 224 44" fill="none" stroke="#c65316" stroke-width="1.6" class="c-flow" />
+      <path d="M 130 74 C 175 74, 185 102, 224 102" fill="none" stroke="#0369a1" stroke-width="1.6" class="c-flow" />
+      <path d="M 130 104 C 175 104, 185 74, 224 74" fill="none" stroke="#6d28d9" stroke-width="1.6" class="c-flow" />
+      <circle r="3" fill="#c65316"><animateMotion dur="1.8s" repeatCount="indefinite" path="M 130 44 C 175 44, 185 44, 224 44" /></circle>
+      <circle r="3" fill="#0369a1"><animateMotion dur="2.2s" repeatCount="indefinite" path="M 130 74 C 175 74, 185 102, 224 102" /></circle>
+
+      <!-- Right: Physical GPU HBM Pages -->
+      <text x="224" y="22" class="mono" font-size="9.5" font-weight="700" fill="#047857">PHYSICAL GPU HBM PAGES (PAGEDATTENTION)</text>
+      <g transform="translate(224, 32)">
+        <rect x="0"   y="0"  width="70" height="24" rx="5" fill="#fce9db" stroke="#c65316" />
+        <text x="35"  y="15.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#c65316">P0 SHARED</text>
+        <rect x="78"  y="0"  width="70" height="24" rx="5" fill="#e4f2fb" stroke="#0369a1" />
+        <text x="113" y="15.5" text-anchor="middle" class="mono" font-size="9" fill="#0369a1">P1 REQ-A</text>
+        <rect x="156" y="0"  width="70" height="24" rx="5" fill="#ffffff" stroke="#e3d6c6" stroke-dasharray="3 2" />
+        <text x="191" y="15.5" text-anchor="middle" class="mono" font-size="9" fill="#8a7b6e">P2 FREE</text>
+        <rect x="234" y="0"  width="70" height="24" rx="5" fill="#f1ebfe" stroke="#6d28d9" />
+        <text x="269" y="15.5" text-anchor="middle" class="mono" font-size="9" fill="#6d28d9">P3 REQ-B</text>
+
+        <rect x="0"   y="30" width="70" height="24" rx="5" fill="#f1ebfe" stroke="#6d28d9" />
+        <text x="35"  y="45.5" text-anchor="middle" class="mono" font-size="9" fill="#6d28d9">P4 REQ-B</text>
+        <rect x="78"  y="30" width="70" height="24" rx="5" fill="#fce9db" stroke="#9a6300" class="c-pulse" />
+        <text x="113" y="45.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#9a6300">P5 ALLOC+</text>
+        <rect x="156" y="30" width="70" height="24" rx="5" fill="#e4f2fb" stroke="#0369a1" />
+        <text x="191" y="45.5" text-anchor="middle" class="mono" font-size="9" fill="#0369a1">P6 REQ-A</text>
+        <rect x="234" y="30" width="70" height="24" rx="5" fill="#e2f7ee" stroke="#047857" />
+        <text x="269" y="45.5" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#047857">P7 PREFIX</text>
+
+        <!-- Utilization Bar -->
+        <rect x="0" y="64" width="304" height="18" rx="6" fill="#ffffff" stroke="#e3d6c6" />
+        <rect x="2" y="66" width="278" height="14" rx="5" fill="#047857" opacity="0.28" />
+        <rect x="2" y="66" width="256" height="14" rx="5" fill="#047857" opacity="0.82">
+          <animate attributeName="width" values="236;282;236" dur="3.4s" repeatCount="indefinite" />
+        </rect>
+        <text x="10" y="76.5" class="mono" font-size="9" font-weight="800" fill="#fbf6ee">HBM UTIL 94% · ZERO FRAGMENTATION</text>
+      </g>
+    
+    </g>
+
+    <!-- Bottom Card Editorial Footer -->
+    <text x="20" y="206" class="sans" font-size="19" font-weight="800" letter-spacing="-0.3" fill="#211b16">KV Cache, PagedAttention &amp; vLLM</text>
+    <text x="20" y="229" class="sans" font-size="13" fill="#62564b">Watch non-contiguous GPU pages eliminate memory waste and unlock 10x batching.</text>
+
+    <!-- Launch Action Footer -->
+    <line x1="20" y1="242" x2="560" y2="242" stroke="#e3d6c6" stroke-width="1" opacity="0.65" />
+    <text x="20" y="259" class="mono" font-size="10.5" fill="#8a7b6e">BROWSER-NATIVE SIMULATOR · INTERACTIVE</text>
+    <text x="560" y="259" text-anchor="end" class="mono" font-size="11" font-weight="800" fill="#6d28d9">LAUNCH LAB &#8594;</text>
+  </g>
+
+  <rect x="1" y="1" width="578" height="270" rx="18" fill="none" stroke="#e3d6c6" stroke-width="1.2" />
+</svg>

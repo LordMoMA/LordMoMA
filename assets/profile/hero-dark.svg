@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="396" viewBox="0 0 1200 396" role="img" aria-label="LeeStack Labs — Learn by running the machine. 41 interactive browser-native systems engineering labs by David Lee.">
+  <defs>
+    <pattern id="hero-grid-dark" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#ffffff" opacity="0.06" />
+    </pattern>
+    <radialGradient id="hero-glow-warm-dark" cx="78%" cy="18%" r="55%">
+      <stop offset="0%" stop-color="#ff8a3d" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#ff8a3d" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hero-glow-cool-dark" cx="15%" cy="88%" r="48%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="accent-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8a3d" />
+      <stop offset="100%" stop-color="#ffd166" />
+    </linearGradient>
+    <linearGradient id="wave-fill-dark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff8a3d" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#ff8a3d" stop-opacity="0.02" />
+    </linearGradient>
+    <clipPath id="hero-clip-dark">
+      <rect x="1" y="1" width="1198" height="394" rx="22" />
+    </clipPath>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'New York', 'Times New Roman', serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+    @keyframes pulseLed {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.38; }
+    }
+    @keyframes ringExpand {
+      0% { r: 4; opacity: 0.75; }
+      100% { r: 13; opacity: 0; }
+    }
+    @keyframes flowDash {
+      from { stroke-dashoffset: 36; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes cellPulseA {
+      0%, 100% { opacity: 0.28; }
+      50% { opacity: 0.95; }
+    }
+    @keyframes cellPulseB {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 0.25; }
+    }
+    @keyframes waveShift {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-96px); }
+    }
+    .led-dot { animation: pulseLed 2.2s ease-in-out infinite; }
+    .led-ring { animation: ringExpand 2.2s ease-out infinite; }
+    .dash-flow { stroke-dasharray: 5 4; animation: flowDash 1.6s linear infinite; }
+    .c-a { animation: cellPulseA 2.8s ease-in-out infinite; }
+    .c-b { animation: cellPulseB 3.1s ease-in-out infinite; }
+    .c-c { animation: cellPulseA 2.3s ease-in-out 0.6s infinite; }
+    .wave-line { animation: waveShift 3.6s linear infinite; }
+  </style>
+
+  <!-- Outer Frame -->
+  <g clip-path="url(#hero-clip-dark)">
+    <rect x="0" y="0" width="1200" height="396" fill="#0c0b0a" />
+    <rect x="0" y="0" width="1200" height="396" fill="url(#hero-grid-dark)" />
+    <rect x="0" y="0" width="1200" height="396" fill="url(#hero-glow-warm-dark)" />
+    <rect x="0" y="0" width="1200" height="396" fill="url(#hero-glow-cool-dark)" />
+
+    <!-- Subtle top highlight line -->
+    <rect x="0" y="0" width="1200" height="2" fill="url(#accent-grad-dark)" opacity="0.65" />
+
+    <!-- LEFT COLUMN: Editorial Hero Copy -->
+    <!-- Kicker Pill -->
+    <rect x="44" y="34" width="386" height="28" rx="14" fill="#1c1916" stroke="#2f2924" stroke-width="1" />
+    <circle cx="62" cy="48" r="4" fill="#86efac" class="led-dot" />
+    <circle cx="62" cy="48" r="4" fill="none" stroke="#86efac" stroke-width="1.2" class="led-ring" />
+    <text x="76" y="52" class="mono" font-size="11" font-weight="700" letter-spacing="1.2" fill="#f7f0e7">LEESTACK LABS</text>
+    <text x="184" y="52" class="mono" font-size="11" fill="#84796e">/</text>
+    <text x="198" y="52" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#b9aea2">BROWSER-NATIVE SIMULATORS</text>
+
+    <!-- Headline -->
+    <text x="44" y="122" class="sans" font-size="52" font-weight="800" letter-spacing="-1.6" fill="#f7f0e7">Learn by running</text>
+    <text x="44" y="176" class="serif" font-size="56" font-style="italic" font-weight="700" letter-spacing="-0.8" fill="url(#accent-grad-dark)">the machine.</text>
+
+    <!-- Subheadline -->
+    <text x="44" y="212" class="sans" font-size="15.5" fill="#b9aea2">Classic systems textbooks &amp; frontier AI architecture rebuilt as tactile instruments.</text>
+    <text x="44" y="234" class="sans" font-size="15.5" fill="#b9aea2">Poke the memory, break the quorum, forge the token — <tspan fill="#f7f0e7" font-weight="600">live in your browser.</tspan></text>
+
+    <!-- Spec Telemetry Strip (4 cells) -->
+    <g transform="translate(44, 256)">
+      <rect x="0" y="0" width="152" height="58" rx="11" fill="#151311" stroke="#2f2924" stroke-width="1" />
+      <text x="14" y="21" class="mono" font-size="10" font-weight="700" letter-spacing="1" fill="#84796e">LIVE LABS</text>
+      <text x="14" y="45" class="mono" font-size="22" font-weight="800" fill="#f7f0e7">41</text>
+      <text x="48" y="44" class="mono" font-size="10.5" fill="#ff8a3d">7 tracks</text>
+
+      <rect x="164" y="0" width="166" height="58" rx="11" fill="#151311" stroke="#2f2924" stroke-width="1" />
+      <text x="178" y="21" class="mono" font-size="10" font-weight="700" letter-spacing="1" fill="#84796e">FREE FOREVER</text>
+      <text x="178" y="45" class="mono" font-size="22" font-weight="800" fill="#86efac">33</text>
+      <text x="212" y="44" class="mono" font-size="10.5" fill="#b9aea2">no sign-in</text>
+
+      <rect x="342" y="0" width="162" height="58" rx="11" fill="#151311" stroke="#2f2924" stroke-width="1" />
+      <text x="356" y="21" class="mono" font-size="10" font-weight="700" letter-spacing="1" fill="#84796e">PRO CAPSTONES</text>
+      <text x="356" y="45" class="mono" font-size="22" font-weight="800" fill="#ffd166">8</text>
+      <text x="378" y="44" class="mono" font-size="10.5" fill="#b9aea2">graded Part II</text>
+
+      <rect x="516" y="0" width="168" height="58" rx="11" fill="#151311" stroke="#2f2924" stroke-width="1" />
+      <text x="530" y="21" class="mono" font-size="10" font-weight="700" letter-spacing="1" fill="#84796e">BUSINESS VAULT</text>
+      <text x="530" y="45" class="mono" font-size="22" font-weight="800" fill="#7dd3fc">7</text>
+      <text x="552" y="44" class="mono" font-size="10.5" fill="#b9aea2">CFO/CEO sims</text>
+    </g>
+
+    <!-- Primary CTA + Author Tag -->
+    <g transform="translate(44, 330)">
+      <rect x="0" y="0" width="244" height="40" rx="20" fill="url(#accent-grad-dark)" />
+      <text x="22" y="25" class="mono" font-size="12.5" font-weight="800" letter-spacing="0.6" fill="#120f0c">&#9654;  LAUNCH LABS STUDIO  &#8594;</text>
+
+      <rect x="256" y="0" width="194" height="40" rx="20" fill="#1c1916" stroke="#4c392a" stroke-width="1" />
+      <text x="274" y="25" class="mono" font-size="12" font-weight="700" fill="#f7f0e7">leestack.dev/labs</text>
+      <circle cx="432" cy="20" r="3.5" fill="#ff8a3d" class="led-dot" />
+
+      <text x="468" y="24" class="mono" font-size="11" fill="#84796e">BY DAVID LEE · @LORDMOMA</text>
+    </g>
+
+    <!-- RIGHT COLUMN: Live Studio 3.0 Telemetry Workbench Bezel -->
+    <g transform="translate(766, 30)">
+      <rect x="0" y="0" width="392" height="338" rx="18" fill="#151311" stroke="#4c392a" stroke-width="1.2" />
+      <!-- Window Header -->
+      <path d="M18,0 H374 A18,18 0 0 1 392,18 V38 H0 V18 A18,18 0 0 1 18,0 Z" fill="#1c1916" />
+      <line x1="0" y1="38" x2="392" y2="38" stroke="#2f2924" stroke-width="1" />
+      <circle cx="20" cy="19" r="4.5" fill="#fca5a5" opacity="0.85" />
+      <circle cx="35" cy="19" r="4.5" fill="#ffd166" opacity="0.85" />
+      <circle cx="50" cy="19" r="4.5" fill="#86efac" opacity="0.85" />
+      <text x="68" y="23" class="mono" font-size="10.5" font-weight="700" letter-spacing="1" fill="#b9aea2">STUDIO 3.0 · LIVE ENGINE</text>
+      <rect x="314" y="10" width="62" height="18" rx="9" fill="#11241a" stroke="#1f4d34" stroke-width="1" />
+      <circle cx="326" cy="19" r="3" fill="#86efac" class="led-dot" />
+      <text x="335" y="22.5" class="mono" font-size="9.5" font-weight="800" fill="#86efac">ONLINE</text>
+
+      <!-- Module 1: Transformer Attention Matrix -->
+      <g transform="translate(18, 52)">
+        <rect x="0" y="0" width="356" height="74" rx="11" fill="#110f0d" stroke="#2f2924" stroke-width="1" />
+        <text x="14" y="20" class="mono" font-size="10" font-weight="700" letter-spacing="0.8" fill="#ff8a3d">01 · TRANSFORMER ATTENTION</text>
+        <text x="274" y="20" class="mono" font-size="10" fill="#84796e">HEAD 4/8</text>
+        <!-- Animated 8x2 Attention Heatmap -->
+        <g transform="translate(14, 30)">
+          <rect x="0"   y="0" width="24" height="13" rx="3" fill="#ff8a3d" opacity="0.92" />
+          <rect x="28"  y="0" width="24" height="13" rx="3" fill="#ff8a3d" class="c-a" />
+          <rect x="56"  y="0" width="24" height="13" rx="3" fill="#ffd166" class="c-b" />
+          <rect x="84"  y="0" width="24" height="13" rx="3" fill="#ff8a3d" opacity="0.25" />
+          <rect x="112" y="0" width="24" height="13" rx="3" fill="#ff8a3d" class="c-c" />
+          <rect x="140" y="0" width="24" height="13" rx="3" fill="#7dd3fc" class="c-a" />
+          <rect x="168" y="0" width="24" height="13" rx="3" fill="#ffd166" opacity="0.72" />
+          <rect x="196" y="0" width="24" height="13" rx="3" fill="#ff8a3d" class="c-b" />
+
+          <rect x="0"   y="17" width="24" height="13" rx="3" fill="#ff8a3d" class="c-b" />
+          <rect x="28"  y="17" width="24" height="13" rx="3" fill="#ffd166" opacity="0.85" />
+          <rect x="56"  y="17" width="24" height="13" rx="3" fill="#7dd3fc" class="c-c" />
+          <rect x="84"  y="17" width="24" height="13" rx="3" fill="#ff8a3d" opacity="0.95" />
+          <rect x="112" y="17" width="24" height="13" rx="3" fill="#ff8a3d" opacity="0.32" />
+          <rect x="140" y="17" width="24" height="13" rx="3" fill="#ffd166" class="c-a" />
+          <rect x="168" y="17" width="24" height="13" rx="3" fill="#ff8a3d" class="c-c" />
+          <rect x="196" y="17" width="24" height="13" rx="3" fill="#7dd3fc" opacity="0.65" />
+        </g>
+        <text x="252" y="45" class="mono" font-size="11" font-weight="700" fill="#f7f0e7">p=0.91</text>
+        <text x="252" y="60" class="mono" font-size="9.5" fill="#b9aea2">softmax(QK&#7488;)</text>
+      </g>
+
+      <!-- Module 2: Raft Consensus Heartbeat -->
+      <g transform="translate(18, 136)">
+        <rect x="0" y="0" width="356" height="78" rx="11" fill="#110f0d" stroke="#2f2924" stroke-width="1" />
+        <text x="14" y="20" class="mono" font-size="10" font-weight="700" letter-spacing="0.8" fill="#7dd3fc">14 · RAFT CONSENSUS</text>
+        <text x="250" y="20" class="mono" font-size="10" fill="#86efac">QUORUM 3/3</text>
+
+        <!-- Edges -->
+        <line x1="56" y1="48" x2="150" y2="38" stroke="#7dd3fc" stroke-width="1.6" class="dash-flow" />
+        <line x1="56" y1="48" x2="150" y2="60" stroke="#7dd3fc" stroke-width="1.6" class="dash-flow" />
+        <line x1="150" y1="38" x2="226" y2="48" stroke="#4c392a" stroke-width="1.2" stroke-dasharray="3 3" />
+
+        <!-- Traveling packet -->
+        <circle r="3.5" fill="#ffd166">
+          <animateMotion dur="1.7s" repeatCount="indefinite" path="M 56 48 L 150 38" />
+        </circle>
+        <circle r="3.5" fill="#7dd3fc">
+          <animateMotion dur="2.1s" repeatCount="indefinite" path="M 56 48 L 150 60" />
+        </circle>
+
+        <!-- Leader Node -->
+        <circle cx="56" cy="48" r="14" fill="#2b1c12" stroke="#ff8a3d" stroke-width="1.8" />
+        <text x="56" y="52" text-anchor="middle" class="mono" font-size="9.5" font-weight="800" fill="#ff8a3d">LDR</text>
+
+        <!-- Follower Nodes -->
+        <circle cx="150" cy="38" r="11" fill="#11222c" stroke="#7dd3fc" stroke-width="1.4" />
+        <text x="150" y="41.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#7dd3fc">F1</text>
+
+        <circle cx="150" cy="60" r="11" fill="#11222c" stroke="#7dd3fc" stroke-width="1.4" />
+        <text x="150" y="63.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="700" fill="#7dd3fc">F2</text>
+
+        <circle cx="226" cy="48" r="11" fill="#1c1916" stroke="#84796e" stroke-width="1.2" stroke-dasharray="2 2" />
+        <text x="226" y="51.5" text-anchor="middle" class="mono" font-size="8.5" fill="#84796e">F3</text>
+
+        <text x="254" y="46" class="mono" font-size="11" font-weight="700" fill="#f7f0e7">TERM 14</text>
+        <text x="254" y="61" class="mono" font-size="9.5" fill="#b9aea2">commitIdx 409</text>
+      </g>
+
+      <!-- Module 3: HBM Throughput Oscilloscope -->
+      <g transform="translate(18, 224)">
+        <rect x="0" y="0" width="356" height="96" rx="11" fill="#110f0d" stroke="#2f2924" stroke-width="1" />
+        <text x="14" y="20" class="mono" font-size="10" font-weight="700" letter-spacing="0.8" fill="#86efac">24 · vLLM KV-CACHE &amp; GPU</text>
+        <text x="242" y="20" class="mono" font-size="10" fill="#b9aea2">1,024 tok/s</text>
+
+        <!-- Clipped Oscilloscope Wave -->
+        <clipPath id="wave-clip-dark">
+          <rect x="12" y="28" width="332" height="44" rx="6" />
+        </clipPath>
+        <g clip-path="url(#wave-clip-dark)">
+          <line x1="12" y1="50" x2="344" y2="50" stroke="#2f2924" stroke-width="1" stroke-dasharray="3 3" />
+          <g class="wave-line">
+            <path d="M 0 54 C 16 38, 32 38, 48 52 C 64 64, 80 62, 96 46 C 112 32, 128 36, 144 50 C 160 62, 176 58, 192 44 C 208 32, 224 38, 240 52 C 256 64, 272 60, 288 46 C 304 34, 320 38, 336 52 C 352 64, 368 60, 384 46 C 400 34, 416 38, 432 52 L 432 74 L 0 74 Z" fill="url(#wave-fill-dark)" />
+            <path d="M 0 54 C 16 38, 32 38, 48 52 C 64 64, 80 62, 96 46 C 112 32, 128 36, 144 50 C 160 62, 176 58, 192 44 C 208 32, 224 38, 240 52 C 256 64, 272 60, 288 46 C 304 34, 320 38, 336 52 C 352 64, 368 60, 384 46 C 400 34, 416 38, 432 52" fill="none" stroke="#ff8a3d" stroke-width="2" />
+          </g>
+        </g>
+
+        <text x="14" y="86" class="mono" font-size="9.5" fill="#84796e">HBM UTIL 94.2%</text>
+        <text x="132" y="86" class="mono" font-size="9.5" fill="#84796e">p99 11.4ms</text>
+        <text x="234" y="86" class="mono" font-size="9.5" font-weight="700" fill="#86efac">0% FRAG</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Border -->
+  <rect x="1" y="1" width="1198" height="394" rx="22" fill="none" stroke="#4c392a" stroke-width="1.2" />
+</svg>

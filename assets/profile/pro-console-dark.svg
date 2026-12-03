@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="366" viewBox="0 0 1200 366" role="img" aria-label="LeeStack PRO — Unlock 8 Graded Part II Capstones and 7 Interactive Business Strategy Cases starting at $9/month.">
+  <defs>
+    <radialGradient id="pro-glow-dark" cx="95%" cy="6%" r="55%">
+      <stop offset="0%" stop-color="#ff8a3d" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#ff8a3d" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="pro-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff8a3d" />
+      <stop offset="100%" stop-color="#ffd166" />
+    </linearGradient>
+    <clipPath id="pro-clip-dark">
+      <rect x="1" y="1" width="1198" height="364" rx="22" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+    @keyframes proPulse { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+    .p-led { animation: proPulse 2s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#pro-clip-dark)">
+    <rect x="0" y="0" width="1200" height="366" fill="#151311" />
+    <rect x="0" y="0" width="1200" height="366" fill="url(#pro-glow-dark)" />
+
+    <!-- Top Console Bar -->
+    <rect x="0" y="0" width="1200" height="42" fill="#1c1916" />
+    <line x1="0" y1="42" x2="1200" y2="42" stroke="#2f2924" stroke-width="1" />
+    <circle cx="28" cy="21" r="4.5" fill="#ff8a3d" class="p-led" />
+    <text x="44" y="25" class="mono" font-size="11" font-weight="800" letter-spacing="1.2" fill="#f7f0e7">UNLOCK FULL STUDIO 3.0 WORKBENCH  ·  LEESTACK PRO</text>
+    <text x="1166" y="25" text-anchor="end" class="mono" font-size="10.5" font-weight="700" fill="#b9aea2">ONE MEMBERSHIP · SYSTEMS CAPSTONES + BUSINESS VAULT + WAVE 3</text>
+
+    <!-- Column 1 Header: PRO Labs -->
+    <text x="38" y="74" class="mono" font-size="10.5" font-weight="800" letter-spacing="1" fill="#ff8a3d">01 / 8 GRADED PART II CAPSTONES</text>
+    <text x="38" y="92" class="sans" font-size="12.5" fill="#b9aea2">Production incident gauntlets &amp; architecture scorecards</text>
+    <text x="38" y="114" class="mono" font-size="11" font-weight="800" fill="#ff8a3d">&#9670;</text><text x="54" y="114" class="sans" font-size="13" font-weight="700" fill="#f7f0e7">Transformer II</text><text x="54" y="127" class="mono" font-size="9.5" fill="#84796e">70B GPU cluster &amp; ZeRO</text><text x="38" y="145" class="mono" font-size="11" font-weight="800" fill="#ff8a3d">&#9670;</text><text x="54" y="145" class="sans" font-size="13" font-weight="700" fill="#f7f0e7">Raft II</text><text x="54" y="158" class="mono" font-size="9.5" fill="#84796e">Split-brain &amp; Figure 8 trap</text><text x="38" y="176" class="mono" font-size="11" font-weight="800" fill="#ff8a3d">&#9670;</text><text x="54" y="176" class="sans" font-size="13" font-weight="700" fill="#f7f0e7">LLM Serving II</text><text x="54" y="189" class="mono" font-size="9.5" fill="#84796e">1,000 req/s &amp; FP8 KV-cache</text><text x="38" y="207" class="mono" font-size="11" font-weight="800" fill="#ff8a3d">&#9670;</text><text x="54" y="207" class="sans" font-size="13" font-weight="700" fill="#f7f0e7">Databases II</text><text x="54" y="220" class="mono" font-size="9.5" fill="#84796e">B-Tree vs LSM &amp; MVCC bloat</text><text x="38" y="238" class="mono" font-size="11" font-weight="800" fill="#ff8a3d">&#9670;</text><text x="54" y="238" class="sans" font-size="13" font-weight="700" fill="#f7f0e7">Security II</text><text x="54" y="251" class="mono" font-size="9.5" fill="#84796e">Red vs Blue SSRF/JWT breach</text><text x="38" y="269" class="mono" font-size="11" font-weight="800" fill="#ff8a3d">&#9670;</text><text x="54" y="269" class="sans" font-size="13" font-weight="700" fill="#f7f0e7">System Design II</text><text x="54" y="282" class="mono" font-size="9.5" fill="#84796e">Multi-region failover &amp; CRDTs</text><text x="38" y="300" class="mono" font-size="11" font-weight="800" fill="#ff8a3d">&#9670;</text><text x="54" y="300" class="sans" font-size="13" font-weight="700" fill="#f7f0e7">Diffusion II &amp; Capstone Pack I</text><text x="54" y="313" class="mono" font-size="9.5" fill="#84796e">Full 48h launch day</text>
+
+    <!-- Vertical Divider 1 -->
+    <line x1="422" y1="62" x2="422" y2="338" stroke="#2f2924" stroke-width="1" />
+
+    <!-- Column 2 Header: Business Vault -->
+    <text x="444" y="74" class="mono" font-size="10.5" font-weight="800" letter-spacing="1" fill="#7dd3fc">02 / 7 INTERACTIVE BUSINESS CASES</text>
+    <text x="444" y="92" class="sans" font-size="12.5" fill="#b9aea2">50 years of silicon, cloud &amp; AI unit-economics sims</text>
+    <rect x="444" y="103" width="368" height="24" rx="7" fill="#110f0d" stroke="#2f2924" stroke-width="0.9" /><text x="456" y="119" class="sans" font-size="12" font-weight="600" fill="#f7f0e7">01 · Computing Pendulum</text><rect x="762" y="106" width="42" height="18" rx="9" fill="#11241a" stroke="#1f4d34" stroke-width="0.9" /><text x="783" y="118" text-anchor="middle" class="mono" font-size="8.5" font-weight="800" fill="#86efac">FREE</text><rect x="444" y="134" width="368" height="24" rx="7" fill="#110f0d" stroke="#2f2924" stroke-width="0.9" /><text x="456" y="150" class="sans" font-size="12" font-weight="600" fill="#f7f0e7">02 · Platform Shifts &amp; CUDA Moat</text><rect x="762" y="137" width="42" height="18" rx="9" fill="#2b1c12" stroke="#6b3d1e" stroke-width="0.9" /><text x="783" y="149" text-anchor="middle" class="mono" font-size="8.5" font-weight="800" fill="#ff8a3d">PRO</text><rect x="444" y="165" width="368" height="24" rx="7" fill="#110f0d" stroke="#2f2924" stroke-width="0.9" /><text x="456" y="181" class="sans" font-size="12" font-weight="600" fill="#f7f0e7">03 · Fabless, Foundries &amp; TSMC Yield</text><rect x="762" y="168" width="42" height="18" rx="9" fill="#2b1c12" stroke="#6b3d1e" stroke-width="0.9" /><text x="783" y="180" text-anchor="middle" class="mono" font-size="8.5" font-weight="800" fill="#ff8a3d">PRO</text><rect x="444" y="196" width="368" height="24" rx="7" fill="#110f0d" stroke="#2f2924" stroke-width="0.9" /><text x="456" y="212" class="sans" font-size="12" font-weight="600" fill="#f7f0e7">04 · Bundling &amp; AI Agent Margins</text><rect x="762" y="199" width="42" height="18" rx="9" fill="#2b1c12" stroke="#6b3d1e" stroke-width="0.9" /><text x="783" y="211" text-anchor="middle" class="mono" font-size="8.5" font-weight="800" fill="#ff8a3d">PRO</text><rect x="444" y="227" width="368" height="24" rx="7" fill="#110f0d" stroke="#2f2924" stroke-width="0.9" /><text x="456" y="243" class="sans" font-size="12" font-weight="600" fill="#f7f0e7">05 · Hyperscaler CapEx &amp; Silicon</text><rect x="762" y="230" width="42" height="18" rx="9" fill="#2b1c12" stroke="#6b3d1e" stroke-width="0.9" /><text x="783" y="242" text-anchor="middle" class="mono" font-size="8.5" font-weight="800" fill="#ff8a3d">PRO</text><rect x="444" y="258" width="368" height="24" rx="7" fill="#110f0d" stroke="#2f2924" stroke-width="0.9" /><text x="456" y="274" class="sans" font-size="12" font-weight="600" fill="#f7f0e7">06 · Open-Core &amp; Standards Wars</text><rect x="762" y="261" width="42" height="18" rx="9" fill="#2b1c12" stroke="#6b3d1e" stroke-width="0.9" /><text x="783" y="273" text-anchor="middle" class="mono" font-size="8.5" font-weight="800" fill="#ff8a3d">PRO</text><rect x="444" y="289" width="368" height="24" rx="7" fill="#110f0d" stroke="#2f2924" stroke-width="0.9" /><text x="456" y="305" class="sans" font-size="12" font-weight="600" fill="#f7f0e7">07 · Memory Wall &amp; Token Margins</text><rect x="762" y="292" width="42" height="18" rx="9" fill="#2b1c12" stroke="#6b3d1e" stroke-width="0.9" /><text x="783" y="304" text-anchor="middle" class="mono" font-size="8.5" font-weight="800" fill="#ff8a3d">PRO</text>
+
+    <!-- Vertical Divider 2 -->
+    <line x1="834" y1="62" x2="834" y2="338" stroke="#2f2924" stroke-width="1" />
+
+    <!-- Column 3: Transparent Pricing Console -->
+    <text x="856" y="74" class="mono" font-size="10.5" font-weight="800" letter-spacing="1" fill="#ffd166">03 / SIMPLE MEMBERSHIP</text>
+    <text x="856" y="92" class="sans" font-size="12.5" fill="#b9aea2">33 free labs &amp; Case 01 stay free forever</text>
+
+    <!-- Plan 1: Monthly -->
+    <rect x="856" y="106" width="310" height="48" rx="11" fill="#1c1916" stroke="#2f2924" stroke-width="1" />
+    <text x="872" y="128" class="sans" font-size="13.5" font-weight="700" fill="#f7f0e7">Monthly</text>
+    <text x="872" y="144" class="mono" font-size="10" fill="#84796e">Cancel anytime</text>
+    <text x="1150" y="135" text-anchor="end" class="mono" font-size="15" font-weight="800" fill="#f7f0e7">$9 <tspan font-size="10.5" font-weight="600" fill="#b9aea2">/ mo</tspan></text>
+
+    <!-- Plan 2: Yearly (Best Value) -->
+    <rect x="856" y="162" width="310" height="56" rx="11" fill="#2b1c12" stroke="#ff8a3d" stroke-width="1.6" />
+    <text x="872" y="185" class="sans" font-size="14" font-weight="800" fill="#f7f0e7">Yearly</text>
+    <rect x="932" y="172" width="76" height="17" rx="8.5" fill="url(#pro-grad-dark)" />
+    <text x="970" y="183.5" text-anchor="middle" class="mono" font-size="8.5" font-weight="800" fill="#120f0c">BEST VALUE</text>
+    <text x="872" y="204" class="mono" font-size="10" fill="#b9aea2">&#8776; $4.90 / month · billed yearly</text>
+    <text x="1150" y="195" text-anchor="end" class="mono" font-size="16" font-weight="800" fill="#ff8a3d">$59 <tspan font-size="10.5" font-weight="600" fill="#b9aea2">/ yr</tspan></text>
+
+    <!-- Plan 3: Founding -->
+    <rect x="856" y="226" width="310" height="48" rx="11" fill="#1c1916" stroke="#2f2924" stroke-width="1" />
+    <text x="872" y="248" class="sans" font-size="13.5" font-weight="700" fill="#f7f0e7">Founding</text>
+    <text x="872" y="264" class="mono" font-size="10" fill="#84796e">One payment · all future PRO waves</text>
+    <text x="1150" y="255" text-anchor="end" class="mono" font-size="15" font-weight="800" fill="#ffd166">$149 <tspan font-size="10.5" font-weight="600" fill="#b9aea2">once</tspan></text>
+
+    <!-- CTA Button -->
+    <rect x="856" y="288" width="310" height="40" rx="20" fill="url(#pro-grad-dark)" />
+    <text x="1011" y="313" text-anchor="middle" class="mono" font-size="12.5" font-weight="800" letter-spacing="0.6" fill="#120f0c">&#9670;  UNLOCK LEESTACK PRO  &#8594;</text>
+
+    <text x="1011" y="346" text-anchor="middle" class="mono" font-size="9.5" fill="#84796e">Stripe Checkout · Instant Unlock · D1 Progress Sync</text>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="364" rx="22" fill="none" stroke="#6b3d1e" stroke-width="1.3" />
+</svg>

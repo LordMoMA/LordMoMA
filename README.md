@@ -1,119 +1,222 @@
-[![Live Shader Animation](./hero-visual.gif)](https://leestack.dev/)
+<!-- LeeStack Studio 3.0 GitHub Profile — Dark & Light Adaptive -->
 
-## ❤️‍🔥 Rules of Thumb for Computer Architecture — A Quantitative Approach
-
-### 1. Amdahl/Case Rule
-> A balanced computer system needs about **1 MB of main memory** and **1 megabit/sec of I/O bandwidth per MIPS** of CPU performance.
-
-### 2. 90/10 Locality Rule
-> A program executes about **90% of its instructions** in **10% of its code**.
-
-### 3. Bandwidth Rule
-> Bandwidth grows by at least the **square of the improvement in latency**.
-
-### 4. 2:1 Cache Rule
-> The miss rate of a **direct-mapped cache** of size N is roughly the same as a **two-way set-associative cache** of size N/2.
-
-### 5. Dependability Rule
-> Design with **no single point of failure**.
-
-### 6. Watt-Year Rule
-> In 2011, the fully burdened cost of **1 Watt per year** in a **Warehouse Scale Computer** in North America—including amortized power and cooling—was about **$2**.
-
-<!--
-## 🦦 Latency Numbers:
-<img width="1578" alt="Screenshot 2024-01-10 at 1 08 24 AM" src="https://github.com/LordMoMA/LordMoMA/assets/67067729/bc4eee32-da89-4957-9c46-5ebbcdfe63ba">
--->
-
-<div align="center">
- <img src="https://raw.githubusercontent.com/LordMoMA/LordMoMA/output/github-contribution-grid-snake-dark.svg" alt="snake">
-</div>
-
-<!--
-<p>
-  <a href="https://github.com/lordmoma/Hexagonal-Architecture">
-    <img src="https://github-readme-stats-chi-tan.vercel.app/api/pin/?username=lordmoma&repo=Hexagonal-Architecture&theme=dark&hide_border=true" height="180">
-  </a>
-  <a href="https://github.com/LordMoMA/AI_skills">
-    <img src="https://github-readme-stats-chi-tan.vercel.app/api/pin/?username=lordmoma&repo=AI_skills&theme=dark&hide_border=true" height="180">
-  </a>
-  <a href="https://github.com/lordmoma/Intelli-Mall">
-    <img src="https://github-readme-stats-chi-tan.vercel.app/api/pin/?username=lordmoma&repo=Intelli-Mall&theme=dark&hide_border=true" height="180">
-  </a>
-  <a href="https://github.com/LordMoMA/blog-aggregator">
-    <img src="https://github-readme-stats-chi-tan.vercel.app/api/pin/?username=lordmoma&repo=blog-aggregator&theme=dark&hide_border=true" height="180">
+<p align="center">
+  <a href="https://leestack.dev/labs/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/hero-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/hero-light.svg">
+      <img alt="LeeStack Labs — Learn by running the machine. 41 interactive browser-native systems engineering labs by David Lee." src="./assets/profile/hero-dark.svg" width="100%">
+    </picture>
   </a>
 </p>
--->
-<!--   <a href="https://kk-edu.netlify.app/register">
-    <img src="https://github.com/1999AZZAR/1999AZZAR/blob/readme/resources/img/grid-snake.svg" alt="snake">
+
+<p align="center">
+  <a href="https://leestack.dev/labs/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-labs-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-labs-light.svg">
+      <img alt="Try 33 Free Labs" src="./assets/profile/pill-labs-dark.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://leestack.dev/labs/transformer/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-transformer-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-transformer-light.svg">
+      <img alt="Start Lab 01: Transformer" src="./assets/profile/pill-transformer-dark.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://leestack.dev/account/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-pro-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-pro-light.svg">
+      <img alt="LeeStack PRO ($9/mo)" src="./assets/profile/pill-pro-dark.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://leestack.dev/business/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-business-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-business-light.svg">
+      <img alt="Business Vault (7 Cases)" src="./assets/profile/pill-business-dark.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://leestack.dev/writing/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-writing-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-writing-light.svg">
+      <img alt="Systems Essays" src="./assets/profile/pill-writing-dark.svg" height="32">
+    </picture>
   </a>
-**LordMoMA/LordMoMA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-![](assets/Bottom_up.svg)
-
-<div align="left">
-  <img src="https://github-readme-stats-chi-tan.vercel.app/api/top-langs/?username=lordmoma&langs_count=10&layout=compact&theme=dark&hide_border=true"/>
-</div>
-- 🔭 I’m writing hard core software engineering articles on Medium.
-- 🌱 I’m revisiting the fundamentals of computer science by learning Nand2Tetris, Redis source code and cyber security in Kali Linux.
-- 💬 Ask me about software architecure, system design & data-intensive applications & AWS.
-
-- :tiger: I think that an engineering org should focus on shipping products and features faster, not making individaul devs more productive.
-- ⚡ I also believe that if I have to fail at something, I would fail fast and work out a new approach to solve it.
-- ⚡ Fun fact: The Apollo 11 mission computer required only 4KB of ram. (2048 words to be exact. [\[1\]](https://en.wikipedia.org/wiki/Apollo_Guidance_Computer))
-
- [![Top Langs](https://github-readme-stats-chi-tan.vercel.app/api/top-langs/?username=lordmoma&langs_count=10&layout=compact&theme=dark&hide_border=true)](https://github.com/lordmoma)
-
-- :deciduous_tree: I've navigated my company towards a cloud transformation in early 2020 -- closed the data centers, built out a modern SaaS development environment, got cloud native with foundational building blocks like containers and Kubernetes, and continued transforming into an AI-driven organization that make our customers' lives easier. 
-
-Here are some ideas to get you started:
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
-- :dancers: I’m looking for collaboration on building open source projects that are reliable, scalable, and maintainable.
-- 🦅 I'm comfortable with Python & JavaScript for data structure and algorithms and Golang for backend development.
-- 😜 I can build complex React apps but I am more passionate for backend engineering.
-- 👯 I have mananged an engineering org of 6 people, and I think the only way to stay sharp in engineering is personally getting hands dirty now and then.
-- This is my recent work on React Dashboard: <h4 href="https://kk-edu.netlify.app/register">Knock Knock Workplace </h4>
-
-- 📫 How to reach me: [twitter](https://twitter.com/)
-
-My recent popular articles in the Go Community (published in 2023): 
-
-[6 Tips on High Performance Go — Advanced Go Topics](https://medium.com/@lordmoma/6-tips-on-high-performance-go-advanced-go-topics-37b601fa329d) 
-
-[Hexagonal Architecture Deep Dive with PostgreSQL, Redis and Go Practices](https://towardsdev.com/hexagonal-architecture-deep-dive-with-postgresql-redis-and-go-practices-4b051f940e93) 
-
-[The Not Good Part About Go Programming](https://medium.com/@lordmoma/whats-not-good-about-go-programming-7b7b7006acf8) 
-
-[SOLID Principles with Go Examples Every Developer Should Master](https://medium.com/towardsdev/solid-principles-with-go-examples-every-developer-should-master-6bc6f9f2b6ab) 
-
-[![lordmoma's github stats](https://github-readme-stats-chi-tan.vercel.app/api?username=lordmoma&include_all_commits=true&show_icons=true&hide_title=true&hide_border=true&theme=dark)](https://github.com/lordmoma)
-<div align="center">
-<h1 align="center">Hola<img width="35" src="https://github.com/1999AZZAR/1999AZZAR/blob/main/resources/img/waving.gif">, I'm David</h1>
-<h4 align="center"> :santa: Sr. Software Engineer and AWS Solutions Architect with experience in delivering high-quality apps that scale. </h4>
-<h4 align="center"> :christmas_tree: Skilled in Agile management with an unapologetically data-driven business strategy. </h4>
-<h4 align="center"> :honeybee: Passionate for reliable, scalable, and maintainable systems. </h4>
-</div>
- <a href="https://github.com/lordmoma/chirpy">
-<img src="https://github-readme-stats-chi-tan.vercel.app/api/pin/?username=lordmoma&repo=chirpy&theme=dark&hide_border=true">
-</a>
-<a href="https://github.com/LordMoMA/pokedex-cli">
-<img src="https://github-readme-stats-chi-tan.vercel.app/api/pin/?username=lordmoma&repo=pokedex-cli&theme=dark&hide_border=true" />
-</a>
-<a href="https://github.com/LordMoMA/blog-aggregator">
-<img src="https://github-readme-stats-chi-tan.vercel.app/api/pin/?username=lordmoma&repo=blog-aggregator&theme=dark&hide_border=true" />
-</a>
 </p>
-<p>
-<a href="https://github.com/LordMoMA/maze">
-<img src="https://github-readme-stats-chi-tan.vercel.app/api/pin/?username=lordmoma&repo=maze&theme=dark&hide_border=true">
-</a>
-  ### "If you want to find the secrets of the universe, think in terms of energy, frequency and vibration." -- Nikola Tesla
--->
 
+<br />
+
+### Interactive Flagship Simulators — Click Any Card to Run Live (Free, No Sign-In)
+
+<p align="center">
+  <a href="https://leestack.dev/labs/transformer/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/card-transformer-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/card-transformer-light.svg">
+      <img alt="Lab 01 — How a Transformer Works" src="./assets/profile/card-transformer-dark.svg" width="49%">
+    </picture>
+  </a>&nbsp;
+  <a href="https://leestack.dev/labs/kv-cache-and-vllm/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/card-kvcache-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/card-kvcache-light.svg">
+      <img alt="Lab 24 — KV Cache, PagedAttention & vLLM" src="./assets/profile/card-kvcache-dark.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leestack.dev/labs/raft/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/card-raft-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/card-raft-light.svg">
+      <img alt="Lab 14 — Raft Consensus" src="./assets/profile/card-raft-dark.svg" width="49%">
+    </picture>
+  </a>&nbsp;
+  <a href="https://leestack.dev/labs/cpu-cache-and-pipeline/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/card-cpucache-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/card-cpucache-light.svg">
+      <img alt="Lab 22 — CPU Caches, Pipelines & Speculation" src="./assets/profile/card-cpucache-dark.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leestack.dev/labs/auth-and-jwt-security/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/card-jwt-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/card-jwt-light.svg">
+      <img alt="Lab 21 — JWT, OAuth & Auth Attacks" src="./assets/profile/card-jwt-dark.svg" width="49%">
+    </picture>
+  </a>&nbsp;
+  <a href="https://leestack.dev/labs/distributed-sql-and-vector-indexes/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/card-distsql-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/card-distsql-light.svg">
+      <img alt="Lab 31 — Distributed SQL & Vector Indexes" src="./assets/profile/card-distsql-dark.svg" width="49%">
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary><strong>Explore All 33 Free Browser-Native Labs Across 7 Engineering Tracks</strong></summary>
+<br />
+
+| Track | Live Interactive Simulators (Click to Launch) |
+| :--- | :--- |
+| **AI & Machine Learning (8)** | [01 · How a Transformer Works](https://leestack.dev/labs/transformer/) · [15 · Inside the GPU](https://leestack.dev/labs/inside-the-gpu/) · [16 · From Noise to Image](https://leestack.dev/labs/from-noise-to-image/) · [17 · The Dice Inside the Chatbot](https://leestack.dev/labs/the-dice-inside/) · [20 · How Neural Networks Learn](https://leestack.dev/labs/how-neural-networks-learn/) · [24 · KV Cache & vLLM](https://leestack.dev/labs/kv-cache-and-vllm/) · [28 · Quantization (FP8/INT4) & LoRA](https://leestack.dev/labs/quantization-and-lora/) · [33 · Speculative Decoding & MoE](https://leestack.dev/labs/speculative-decoding-and-moe/) |
+| **CPU, Hardware & OS (6)** | [02 · CPU Scheduling](https://leestack.dev/labs/cpu-scheduling/) · [03 · Memory & Paging](https://leestack.dev/labs/memory-paging/) · [05 · Threads, Locks & Races](https://leestack.dev/labs/threads-locks/) · [07 · File Systems](https://leestack.dev/labs/file-systems/) · [22 · CPU Caches & Pipelines](https://leestack.dev/labs/cpu-cache-and-pipeline/) · [29 · SIMD & Garbage Collection](https://leestack.dev/labs/simd-and-garbage-collection/) |
+| **Distributed Systems (4)** | [12 · Replication & Sharding](https://leestack.dev/labs/replication/) · [13 · Consistency & Quorums](https://leestack.dev/labs/consistency/) · [14 · Raft Consensus](https://leestack.dev/labs/raft/) · [18 · Queues & Backpressure](https://leestack.dev/labs/queues-and-backpressure/) |
+| **Databases (4)** | [06 · B-Trees & Indexing](https://leestack.dev/labs/b-trees/) · [10 · Transactions & Isolation](https://leestack.dev/labs/transactions/) · [11 · Query Planning](https://leestack.dev/labs/query-planning/) · [31 · Distributed SQL & Vector Indexes](https://leestack.dev/labs/distributed-sql-and-vector-indexes/) |
+| **Networking & Edge (5)** | [04 · How a Packet Gets There](https://leestack.dev/labs/networking/) · [08 · The TLS Handshake](https://leestack.dev/labs/tls-handshake/) · [09 · Load Balancers & CDNs](https://leestack.dev/labs/load-balancers/) · [26 · DNS, BGP & HTTP/3 QUIC](https://leestack.dev/labs/dns-bgp-and-http3/) · [32 · TCP Congestion Control (CUBIC vs BBR)](https://leestack.dev/labs/tcp-congestion-control/) |
+| **Security & Auth (3)** | [21 · JWT, OAuth & Auth Attacks](https://leestack.dev/labs/auth-and-jwt-security/) · [27 · SQLi, CSP & Memory Tagging](https://leestack.dev/labs/sqli-csp-and-memory-safety/) · [30 · Zero-Trust mTLS & Passkeys](https://leestack.dev/labs/mtls-and-passkeys/) |
+| **System Design (3)** | [19 · Monolith → Microservices](https://leestack.dev/labs/monolith-to-microservices/) · [23 · Rate Limiters & Token Buckets](https://leestack.dev/labs/rate-limiters/) · [25 · Consistent Hashing](https://leestack.dev/labs/consistent-hashing/) |
+
+</details>
+
+<br />
+
+### LeeStack PRO & Business Strategy Vault
+
+<p align="center">
+  <a href="https://leestack.dev/account/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pro-console-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pro-console-light.svg">
+      <img alt="LeeStack PRO — 8 Graded Part II Capstones + 7 Interactive Business Strategy Cases starting at $9/month" src="./assets/profile/pro-console-dark.svg" width="100%">
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary><strong>Inspect All 8 PRO Part II Capstones &amp; 7 Business Strategy Cases</strong></summary>
+<br />
+
+#### Part II PRO Capstones (Graded Production Gauntlets)
+| Capstone | What You Engineer & Defend |
+| :--- | :--- |
+| [**Transformer II — Training at Scale**](https://leestack.dev/labs/pro/transformer-ii/) | Fit a 70B run into 80 GB/GPU with Data, Tensor & Pipeline parallelism, ZeRO, and checkpointing |
+| [**Raft II — Consensus Under Fire**](https://leestack.dev/labs/pro/raft-ii/) | Survive network partitions, the Figure 8 commitment trap, log repair & live membership changes |
+| [**LLM Serving II — 1,000 req/s on a Budget**](https://leestack.dev/labs/pro/inference-ii/) | Split prefill/decode pools, route by shared prefix, quantize KV-caches to FP8/INT4 & hit TTFT/TPOT SLAs |
+| [**Databases II — Storage Engines & MVCC**](https://leestack.dev/labs/pro/databases-ii/) | Pit B-Trees against LSM-Trees, survive compaction storms & stop MVCC vacuum bloat / TXID wraparound |
+| [**Security II — Production Breach & IR**](https://leestack.dev/labs/pro/security-ii/) | Red Team vs Blue Team across SSRF-to-IMDS credential theft, JWT key pivot & CSP/WAF containment |
+| [**System Design II — Multi-Region Active-Active**](https://leestack.dev/labs/pro/system-design-ii/) | Steer Geo-DNS failover, collapse cache stampedes with singleflight, merge CRDTs & survive a brownout |
+| [**Diffusion II — Control & Conditioning**](https://leestack.dev/labs/pro/diffusion-ii/) | Tune noise schedules, classifier-free guidance, sketch conditioning & inpainting on a live model |
+| [**Capstone Pack I — Launch Day Ops**](https://leestack.dev/labs/pro/capstone-pack-i/) | Chain 70B training, Raft defense & diffusion batch production on a single live incident timeline |
+
+#### Business Strategy Vault (Interactive CFO & CEO Simulators)
+- [**Case 01 · The Computing Pendulum (FREE)**](https://leestack.dev/business/computing-pendulum/) — 50 years of vertical stacks vs. commodity ecosystems (IBM → Oracle → Google → NVIDIA & vLLM)
+- [**Case 02 · Platform Transitions & Developer Gravity (PRO)**](https://leestack.dev/business/pro/platform-transitions/) — Win32, iOS 30% take-rates, NVIDIA's 17-year CUDA fortress & the Innovator's Dilemma
+- [**Case 03 · Fabless, Foundries & TSMC's Moat (PRO)**](https://leestack.dev/business/pro/semiconductor-economics/) — $25B EUV CapEx cliffs, 300mm Poisson wafer yield physics & CoWoS packaging bottlenecks
+- [**Case 04 · Bundling, Unbundling & Value Capture (PRO)**](https://leestack.dev/business/pro/bundling-and-margin-migration/) — Microsoft 365 vs. Slack, vertical SaaS + fintech & outcome-based AI agent pricing
+- [**Case 05 · Hyperscaler CapEx, Silicon & Lock-In (PRO)**](https://leestack.dev/business/pro/hyperscaler-capex-and-silicon/) — Cloud depreciation curves, AWS Graviton/Nitro, TPU/Trainium & egress data gravity
+- [**Case 06 · Open-Core, Standards & Switching Costs (PRO)**](https://leestack.dev/business/pro/open-core-and-standards-wars/) — Commoditizing complements (Linux, Llama), AWS strip-mining & open-core paywall design
+- [**Case 07 · The Memory Wall & Token Margin Physics (PRO)**](https://leestack.dev/business/pro/ai-token-unit-economics/) — Why $20/mo AI subs go negative, 14x batching COGS cliffs & 90% prompt-caching savings
+
+</details>
+
+<br />
+
+### Beyond the Labs — Products, Writing & Advisory
+
+<p align="center">
+  <a href="https://www.crimewatches.com/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eco-crimewatch-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/eco-crimewatch-light.svg">
+      <img alt="CrimeWatch AI — Live global crime-data platform across 197 cities in 14 countries" src="./assets/profile/eco-crimewatch-dark.svg" width="32.2%">
+    </picture>
+  </a>&nbsp;
+  <a href="https://leestack.dev/writing/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eco-writing-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/eco-writing-light.svg">
+      <img alt="Systems Writing — Deep-dive engineering essays at leestack.dev" src="./assets/profile/eco-writing-dark.svg" width="32.2%">
+    </picture>
+  </a>&nbsp;
+  <a href="mailto:david@leestack.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eco-advisory-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/eco-advisory-light.svg">
+      <img alt="David Lee — Rust, Go & security-first distributed systems consulting" src="./assets/profile/eco-advisory-dark.svg" width="32.2%">
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary><strong>❤️‍🔥 Rules of Thumb for Computer Architecture — A Quantitative Approach (Hennessy &amp; Patterson)</strong></summary>
+<br />
+
+1. **Amdahl / Case Rule** — A balanced computer system needs about **1 MB of main memory** and **1 megabit/sec of I/O bandwidth per MIPS** of CPU performance.
+2. **90/10 Locality Rule** — A program executes about **90% of its instructions** in **10% of its code**.
+3. **Bandwidth Rule** — Bandwidth grows by at least the **square of the improvement in latency**.
+4. **2:1 Cache Rule** — The miss rate of a **direct-mapped cache** of size *N* is roughly the same as a **two-way set-associative cache** of size *N/2*.
+5. **Dependability Rule** — Design with **no single point of failure**.
+6. **Watt-Year Rule** — In 2011, the fully burdened cost of **1 Watt per year** in a **Warehouse Scale Computer** in North America (including amortized power and cooling) was about **$2**.
+
+</details>
+
+<br />
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LordMoMA/LordMoMA/output/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LordMoMA/LordMoMA/output/github-contribution-grid-snake.svg">
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/LordMoMA/LordMoMA/output/github-contribution-grid-snake-dark.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <sub>
+    Built by <a href="https://leestack.dev/about/">David Lee</a> in Toronto ·
+    <a href="https://leestack.dev/labs/">LeeStack Labs</a> ·
+    <a href="https://leestack.dev/business/">Business Vault</a> ·
+    <a href="https://www.crimewatches.com/">CrimeWatch AI</a> ·
+    <a href="mailto:david@leestack.dev">david@leestack.dev</a>
+  </sub>
+</p>
