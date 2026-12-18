@@ -50,6 +50,46 @@
 
 <br />
 
+### Featured Launch — CrimeWatch AI (1-Minute Film &amp; Live Map)
+
+https://github.com/user-attachments/assets/fa166ce3-bed7-4a7d-9ded-0c26d8c52ee1
+
+<p align="center">
+  <a href="https://www.crimewatches.com/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/crimewatch-strip-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/crimewatch-strip-light.svg">
+      <img alt="CrimeWatch AI — Know your city. Block by block. 228+ cities in 43 countries. Open crimewatches.com." src="./assets/profile/crimewatch-strip-dark.svg" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.crimewatches.com/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-cw-site-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-cw-site-light.svg">
+      <img alt="Open crimewatches.com" src="./assets/profile/pill-cw-site-dark.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.crimewatches.com/?city=toronto&amp;lens=activity" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-cw-lens-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-cw-lens-light.svg">
+      <img alt="Try Toronto City Lens on CrimeWatch AI" src="./assets/profile/pill-cw-lens-dark.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.youtube.com/watch?v=FQaMoWplNvU" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-cw-watch-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-cw-watch-light.svg">
+      <img alt="Watch on YouTube (HD)" src="./assets/profile/pill-cw-watch-dark.svg" height="32">
+    </picture>
+  </a>
+</p>
+
+<br />
+
 ### Interactive Flagship Simulators — Click Any Card to Run Live (Free, No Sign-In)
 
 <p align="center">
@@ -169,7 +209,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eco-crimewatch-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/profile/eco-crimewatch-light.svg">
-      <img alt="CrimeWatch AI — Live global crime-data platform across 197 cities in 14 countries" src="./assets/profile/eco-crimewatch-dark.svg" width="32.2%">
+      <img alt="CrimeWatch AI — Live global crime-data platform across 228+ cities in 43 countries" src="./assets/profile/eco-crimewatch-dark.svg" width="32.2%">
     </picture>
   </a>&nbsp;
   <a href="https://leestack.dev/writing/" target="_blank">

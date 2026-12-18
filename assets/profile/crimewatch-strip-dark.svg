@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="124" viewBox="0 0 1200 124" role="img" aria-label="CrimeWatch AI — Know your city. Block by block. 228+ cities in 43 countries. Open crimewatches.com.">
+  <defs>
+    <pattern id="cws-grid-dark" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="#ffffff" opacity="0.06" />
+    </pattern>
+    <radialGradient id="cws-glow-dark" cx="90%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.20" />
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cws-grad-dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#2dd4bf" />
+    </linearGradient>
+    <clipPath id="cws-clip-dark">
+      <rect x="1" y="1" width="1198" height="122" rx="18" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; }
+    .serif { font-family: Georgia, 'New York', 'Times New Roman', serif; }
+    .mono { font-family: 'SFMono-Regular', ui-monospace, 'JetBrains Mono', Menlo, Monaco, Consolas, monospace; }
+    @keyframes cwsPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @keyframes cwsRing { 0% { r: 3; opacity: 0.75; } 100% { r: 9; opacity: 0; } }
+    .cws-led { animation: cwsPulse 2.2s ease-in-out infinite; }
+    .cws-ring { animation: cwsRing 2.2s ease-out infinite; }
+  </style>
+
+  <g clip-path="url(#cws-clip-dark)">
+    <rect x="0" y="0" width="1200" height="124" fill="#151311" />
+    <rect x="0" y="0" width="1200" height="124" fill="url(#cws-grid-dark)" />
+    <rect x="0" y="0" width="1200" height="124" fill="url(#cws-glow-dark)" />
+    <rect x="0" y="0" width="1200" height="2.2" fill="url(#cws-grad-dark)" opacity="0.85" />
+
+    <!-- Left: Shield + Brand + Tagline -->
+    <g transform="translate(28, 24)">
+      <path d="M16 1.5 L30 7.2 V17.2 C30 26.2 23.9 33.4 16 36.2 C8.1 33.4 2 26.2 2 17.2 V7.2 Z" fill="#0e2620" stroke="#34d399" stroke-width="2.1" stroke-linejoin="round" />
+      <path d="M7.5 18.8 H12.2 L14.5 13.0 L17.6 24.4 L20.1 17.0 L21.7 18.8 H24.6" fill="none" stroke="#34d399" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+
+      <text x="44" y="25" class="sans" font-size="25" font-weight="800" letter-spacing="-0.6" fill="#f7f0e7">Crime<tspan fill="#34d399">Watch</tspan> <tspan font-size="18" font-weight="700" fill="#b9aea2">AI</tspan></text>
+
+      <!-- Live Pill -->
+      <rect x="236" y="5" width="70" height="22" rx="11" fill="#0e2620" stroke="#1f5a4a" stroke-width="1" />
+      <circle cx="250" cy="16" r="3" fill="#34d399" class="cws-led" />
+      <circle cx="250" cy="16" r="3" fill="none" stroke="#34d399" stroke-width="1.1" class="cws-ring" />
+      <text x="260" y="19.5" class="mono" font-size="9.5" font-weight="800" letter-spacing="0.9" fill="#34d399">LIVE</text>
+
+      <!-- Tagline -->
+      <text x="0" y="61" class="sans" font-size="16" font-weight="700" letter-spacing="-0.3" fill="#f7f0e7">Know your city. <tspan class="serif" font-style="italic" font-size="17.5" fill="url(#cws-grad-dark)">Block by block.</tspan></text>
+      <text x="0" y="81" class="sans" font-size="12.5" fill="#b9aea2">GPU-accelerated H3 heatmaps, City Lens activity adjustments &amp; Ask Mycroft AI.</text>
+    </g>
+
+    <!-- Center-Right: Two Telemetry Cells -->
+    <g transform="translate(566, 28)">
+      <rect x="0" y="0" width="166" height="68" rx="12" fill="#1c1916" stroke="#2f2924" stroke-width="1" />
+      <text x="16" y="21" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#84796e">COVERAGE</text>
+      <text x="16" y="45" class="mono" font-size="22" font-weight="800" fill="#34d399">228+</text>
+      <text x="16" y="60" class="mono" font-size="10.5" fill="#b9aea2">cities · 43 countries</text>
+
+      <rect x="178" y="0" width="174" height="68" rx="12" fill="#1c1916" stroke="#2f2924" stroke-width="1" />
+      <text x="194" y="21" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="#84796e">METRO ARCHIVES</text>
+      <text x="194" y="45" class="mono" font-size="22" font-weight="800" fill="#f7f0e7">5.28M+</text>
+      <text x="194" y="60" class="mono" font-size="10.5" fill="#b9aea2">incidents · 12 metros</text>
+    </g>
+
+    <!-- Far Right: Primary CTA -->
+    <g transform="translate(940, 32)">
+      <rect x="0" y="0" width="232" height="44" rx="22" fill="url(#cws-grad-dark)" />
+      <text x="116" y="26.5" text-anchor="middle" class="mono" font-size="12" font-weight="800" letter-spacing="0.6" fill="#061511">OPEN CRIMEWATCH  &#8594;</text>
+      <text x="116" y="62" text-anchor="middle" class="mono" font-size="10" fill="#84796e">crimewatches.com</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="122" rx="18" fill="none" stroke="#244a40" stroke-width="1.3" />
+</svg>

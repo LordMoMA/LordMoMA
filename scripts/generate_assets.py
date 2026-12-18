@@ -344,6 +344,16 @@ def build_pill(theme_name: str, t: dict, label: str, icon: str, width: int, vari
         stroke = t["accent_border"]
         fg = t["accent2"] if theme_name == "dark" else t["accent"]
         icon_fg = t["accent"]
+    elif variant == "emerald":
+        bg = f"url(#pill-em-{theme_name})"
+        stroke = "#34d399" if theme_name == "dark" else "#059669"
+        fg = "#071612" if theme_name == "dark" else "#ffffff"
+        icon_fg = fg
+    elif variant == "youtube":
+        bg = "#261416" if theme_name == "dark" else "#fef2f2"
+        stroke = "#7f2d34" if theme_name == "dark" else "#f5b5b5"
+        fg = t["text"]
+        icon_fg = "#ff4d4f" if theme_name == "dark" else "#dc2626"
     else:
         bg = t["surface"]
         stroke = t["border"]
@@ -356,6 +366,10 @@ def build_pill(theme_name: str, t: dict, label: str, icon: str, width: int, vari
     <linearGradient id="pill-grad-{theme_name}" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="{t['accent']}" />
       <stop offset="100%" stop-color="{t['accent2']}" />
+    </linearGradient>
+    <linearGradient id="pill-em-{theme_name}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{'#34d399' if theme_name == 'dark' else '#059669'}" />
+      <stop offset="100%" stop-color="{'#2dd4bf' if theme_name == 'dark' else '#0d9488'}" />
     </linearGradient>
   </defs>
   <rect x="1" y="1" width="{width - 2}" height="38" rx="19" fill="{bg}" stroke="{stroke}" stroke-width="1.2" />
@@ -948,6 +962,96 @@ def build_eco_card(
 """
 
 
+# ---------------------------------------------------------------------------
+# 5B. FEATURED LAUNCH: CRIMEWATCH AI FULL-WIDTH STRIP (1200 x 124)
+# ---------------------------------------------------------------------------
+def build_crimewatch_strip(theme_name: str, t: dict) -> str:
+    is_dark = theme_name == "dark"
+    em = "#34d399" if is_dark else "#059669"
+    em2 = "#2dd4bf" if is_dark else "#0d9488"
+    em_bg = "#0e2620" if is_dark else "#e3f7f0"
+    em_bd = "#1f5a4a" if is_dark else "#8ad7be"
+    em_fg = "#061511" if is_dark else "#ffffff"
+    outer_bd = "#244a40" if is_dark else "#b9dfd2"
+
+    return f"""
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="124" viewBox="0 0 1200 124" role="img" aria-label="CrimeWatch AI — Know your city. Block by block. 228+ cities in 43 countries. Open crimewatches.com.">
+  <defs>
+    <pattern id="cws-grid-{theme_name}" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="0.9" fill="{t['grid_dot']}" opacity="{t['grid_opacity']}" />
+    </pattern>
+    <radialGradient id="cws-glow-{theme_name}" cx="90%" cy="20%" r="48%">
+      <stop offset="0%" stop-color="{em}" stop-opacity="{'0.20' if is_dark else '0.14'}" />
+      <stop offset="100%" stop-color="{em}" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="cws-grad-{theme_name}" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="{em}" />
+      <stop offset="100%" stop-color="{em2}" />
+    </linearGradient>
+    <clipPath id="cws-clip-{theme_name}">
+      <rect x="1" y="1" width="1198" height="122" rx="18" />
+    </clipPath>
+  </defs>
+  <style>
+    .sans {{ font-family: {FONT_SANS}; }}
+    .serif {{ font-family: {FONT_SERIF}; }}
+    .mono {{ font-family: {FONT_MONO}; }}
+    @keyframes cwsPulse {{ 0%, 100% {{ opacity: 1; }} 50% {{ opacity: 0.35; }} }}
+    @keyframes cwsRing {{ 0% {{ r: 3; opacity: 0.75; }} 100% {{ r: 9; opacity: 0; }} }}
+    .cws-led {{ animation: cwsPulse 2.2s ease-in-out infinite; }}
+    .cws-ring {{ animation: cwsRing 2.2s ease-out infinite; }}
+  </style>
+
+  <g clip-path="url(#cws-clip-{theme_name})">
+    <rect x="0" y="0" width="1200" height="124" fill="{t['bg_elev']}" />
+    <rect x="0" y="0" width="1200" height="124" fill="url(#cws-grid-{theme_name})" />
+    <rect x="0" y="0" width="1200" height="124" fill="url(#cws-glow-{theme_name})" />
+    <rect x="0" y="0" width="1200" height="2.2" fill="url(#cws-grad-{theme_name})" opacity="0.85" />
+
+    <!-- Left: Shield + Brand + Tagline -->
+    <g transform="translate(28, 24)">
+      <path d="M16 1.5 L30 7.2 V17.2 C30 26.2 23.9 33.4 16 36.2 C8.1 33.4 2 26.2 2 17.2 V7.2 Z" fill="{em_bg}" stroke="{em}" stroke-width="2.1" stroke-linejoin="round" />
+      <path d="M7.5 18.8 H12.2 L14.5 13.0 L17.6 24.4 L20.1 17.0 L21.7 18.8 H24.6" fill="none" stroke="{em}" stroke-width="2.0" stroke-linecap="round" stroke-linejoin="round" />
+
+      <text x="44" y="25" class="sans" font-size="25" font-weight="800" letter-spacing="-0.6" fill="{t['text']}">Crime<tspan fill="{em}">Watch</tspan> <tspan font-size="18" font-weight="700" fill="{t['muted']}">AI</tspan></text>
+
+      <!-- Live Pill -->
+      <rect x="236" y="5" width="70" height="22" rx="11" fill="{em_bg}" stroke="{em_bd}" stroke-width="1" />
+      <circle cx="250" cy="16" r="3" fill="{em}" class="cws-led" />
+      <circle cx="250" cy="16" r="3" fill="none" stroke="{em}" stroke-width="1.1" class="cws-ring" />
+      <text x="260" y="19.5" class="mono" font-size="9.5" font-weight="800" letter-spacing="0.9" fill="{em}">LIVE</text>
+
+      <!-- Tagline -->
+      <text x="0" y="61" class="sans" font-size="16" font-weight="700" letter-spacing="-0.3" fill="{t['text']}">Know your city. <tspan class="serif" font-style="italic" font-size="17.5" fill="url(#cws-grad-{theme_name})">Block by block.</tspan></text>
+      <text x="0" y="81" class="sans" font-size="12.5" fill="{t['muted']}">GPU-accelerated H3 heatmaps, City Lens activity adjustments &amp; Ask Mycroft AI.</text>
+    </g>
+
+    <!-- Center-Right: Two Telemetry Cells -->
+    <g transform="translate(566, 28)">
+      <rect x="0" y="0" width="166" height="68" rx="12" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1" />
+      <text x="16" y="21" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="{t['subtle']}">COVERAGE</text>
+      <text x="16" y="45" class="mono" font-size="22" font-weight="800" fill="{em}">228+</text>
+      <text x="16" y="60" class="mono" font-size="10.5" fill="{t['muted']}">cities · 43 countries</text>
+
+      <rect x="178" y="0" width="174" height="68" rx="12" fill="{t['surface']}" stroke="{t['border']}" stroke-width="1" />
+      <text x="194" y="21" class="mono" font-size="9.5" font-weight="700" letter-spacing="0.9" fill="{t['subtle']}">METRO ARCHIVES</text>
+      <text x="194" y="45" class="mono" font-size="22" font-weight="800" fill="{t['text']}">5.28M+</text>
+      <text x="194" y="60" class="mono" font-size="10.5" fill="{t['muted']}">incidents · 12 metros</text>
+    </g>
+
+    <!-- Far Right: Primary CTA -->
+    <g transform="translate(940, 32)">
+      <rect x="0" y="0" width="232" height="44" rx="22" fill="url(#cws-grad-{theme_name})" />
+      <text x="116" y="26.5" text-anchor="middle" class="mono" font-size="12" font-weight="800" letter-spacing="0.6" fill="{em_fg}">OPEN CRIMEWATCH  &#8594;</text>
+      <text x="116" y="62" text-anchor="middle" class="mono" font-size="10" fill="{t['subtle']}">crimewatches.com</text>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="1198" height="122" rx="18" fill="none" stroke="{outer_bd}" stroke-width="1.3" />
+</svg>
+"""
+
+
 def main() -> None:
     for theme_name, t in THEMES.items():
         # 1. Hero
@@ -960,6 +1064,9 @@ def main() -> None:
             ("pill-pro", "LeeStack PRO ($9/mo)", "&#9670;", 198, "pro"),
             ("pill-business", "Business Vault (7)", "&#9672;", 180, "ghost"),
             ("pill-writing", "Systems Essays", "&#10022;", 158, "ghost"),
+            ("pill-cw-watch", "Watch on YouTube (HD)", "&#9654;", 218, "youtube"),
+            ("pill-cw-site", "Open crimewatches.com", "&#8599;", 220, "emerald"),
+            ("pill-cw-lens", "Try Toronto City Lens", "&#9678;", 216, "ghost"),
         ]
         for pid, label, icon, width, variant in pills:
             write_svg(f"{pid}-{theme_name}.svg", build_pill(theme_name, t, label, icon, width, variant))
@@ -974,6 +1081,9 @@ def main() -> None:
 
         # 4. PRO + Business Vault Console
         write_svg(f"pro-console-{theme_name}.svg", build_pro_console(theme_name, t))
+
+        # 5B. Featured Launch: CrimeWatch AI Strip
+        write_svg(f"crimewatch-strip-{theme_name}.svg", build_crimewatch_strip(theme_name, t))
 
         # 5. Ecosystem Cards
         radar_art = f"""
@@ -990,10 +1100,10 @@ def main() -> None:
         write_svg(
             f"eco-crimewatch-{theme_name}.svg",
             build_eco_card(
-                theme_name, t, "crimewatch", "LIVE PRODUCT", "197 CITIES",
+                theme_name, t, "crimewatch", "LIVE PRODUCT", "228+ CITIES",
                 "CrimeWatch AI",
-                "Global crime-data platform across 14",
-                "countries, run 24/7 by AI agents.",
+                "Global crime-data platform across 43",
+                "countries, with AI safety briefings.",
                 "VISIT CRIMEWATCHES.COM", t["info"], radar_art,
             ),
         )
