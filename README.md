@@ -1,5 +1,45 @@
 <!-- LeeStack Studio 3.0 GitHub Profile — Dark & Light Adaptive -->
 
+### Featured Launch — CrimeWatch AI (1-Minute Film &amp; Live Map)
+
+https://github.com/user-attachments/assets/fa166ce3-bed7-4a7d-9ded-0c26d8c52ee1
+
+<p align="center">
+  <a href="https://www.crimewatches.com/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/crimewatch-strip-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/crimewatch-strip-light.svg">
+      <img alt="CrimeWatch AI — Know your city. Block by block. 228+ cities in 43 countries. Open crimewatches.com." src="./assets/profile/crimewatch-strip-dark.svg" width="100%">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.crimewatches.com/" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-cw-site-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-cw-site-light.svg">
+      <img alt="Open crimewatches.com" src="./assets/profile/pill-cw-site-dark.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.crimewatches.com/?city=toronto&amp;lens=activity" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-cw-lens-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-cw-lens-light.svg">
+      <img alt="Try Toronto City Lens on CrimeWatch AI" src="./assets/profile/pill-cw-lens-dark.svg" height="32">
+    </picture>
+  </a>&nbsp;
+  <a href="https://www.youtube.com/watch?v=FQaMoWplNvU" target="_blank">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-cw-watch-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-cw-watch-light.svg">
+      <img alt="Watch on YouTube (HD)" src="./assets/profile/pill-cw-watch-dark.svg" height="32">
+    </picture>
+  </a>
+</p>
+
+<br />
+
 <p align="center">
   <a href="https://leestack.dev/labs/" target="_blank">
     <picture>
@@ -44,46 +84,6 @@
       <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-writing-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-writing-light.svg">
       <img alt="Systems Essays" src="./assets/profile/pill-writing-dark.svg" height="32">
-    </picture>
-  </a>
-</p>
-
-<br />
-
-### Featured Launch — CrimeWatch AI (1-Minute Film &amp; Live Map)
-
-https://github.com/user-attachments/assets/fa166ce3-bed7-4a7d-9ded-0c26d8c52ee1
-
-<p align="center">
-  <a href="https://www.crimewatches.com/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/crimewatch-strip-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/crimewatch-strip-light.svg">
-      <img alt="CrimeWatch AI — Know your city. Block by block. 228+ cities in 43 countries. Open crimewatches.com." src="./assets/profile/crimewatch-strip-dark.svg" width="100%">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://www.crimewatches.com/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-cw-site-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-cw-site-light.svg">
-      <img alt="Open crimewatches.com" src="./assets/profile/pill-cw-site-dark.svg" height="32">
-    </picture>
-  </a>&nbsp;
-  <a href="https://www.crimewatches.com/?city=toronto&amp;lens=activity" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-cw-lens-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-cw-lens-light.svg">
-      <img alt="Try Toronto City Lens on CrimeWatch AI" src="./assets/profile/pill-cw-lens-dark.svg" height="32">
-    </picture>
-  </a>&nbsp;
-  <a href="https://www.youtube.com/watch?v=FQaMoWplNvU" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/pill-cw-watch-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/pill-cw-watch-light.svg">
-      <img alt="Watch on YouTube (HD)" src="./assets/profile/pill-cw-watch-dark.svg" height="32">
     </picture>
   </a>
 </p>
@@ -202,54 +202,26 @@ https://github.com/user-attachments/assets/fa166ce3-bed7-4a7d-9ded-0c26d8c52ee1
 
 <br />
 
-### Beyond the Labs — Products, Writing & Advisory
+### Beyond the Labs — Writing & Advisory
 
 <p align="center">
-  <a href="https://www.crimewatches.com/" target="_blank">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eco-crimewatch-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/profile/eco-crimewatch-light.svg">
-      <img alt="CrimeWatch AI — Live global crime-data platform across 228+ cities in 43 countries" src="./assets/profile/eco-crimewatch-dark.svg" width="32.2%">
-    </picture>
-  </a>&nbsp;
   <a href="https://leestack.dev/writing/" target="_blank">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eco-writing-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/profile/eco-writing-light.svg">
-      <img alt="Systems Writing — Deep-dive engineering essays at leestack.dev" src="./assets/profile/eco-writing-dark.svg" width="32.2%">
+      <img alt="Systems Writing — Deep-dive engineering essays at leestack.dev" src="./assets/profile/eco-writing-dark.svg" width="49%">
     </picture>
   </a>&nbsp;
   <a href="mailto:david@leestack.dev">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./assets/profile/eco-advisory-dark.svg">
       <source media="(prefers-color-scheme: light)" srcset="./assets/profile/eco-advisory-light.svg">
-      <img alt="David Lee — Rust, Go & security-first distributed systems consulting" src="./assets/profile/eco-advisory-dark.svg" width="32.2%">
+      <img alt="David Lee — Rust, Go & security-first distributed systems consulting" src="./assets/profile/eco-advisory-dark.svg" width="49%">
     </picture>
   </a>
 </p>
 
-<details>
-<summary><strong>❤️‍🔥 Rules of Thumb for Computer Architecture — A Quantitative Approach (Hennessy &amp; Patterson)</strong></summary>
 <br />
-
-1. **Amdahl / Case Rule** — A balanced computer system needs about **1 MB of main memory** and **1 megabit/sec of I/O bandwidth per MIPS** of CPU performance.
-2. **90/10 Locality Rule** — A program executes about **90% of its instructions** in **10% of its code**.
-3. **Bandwidth Rule** — Bandwidth grows by at least the **square of the improvement in latency**.
-4. **2:1 Cache Rule** — The miss rate of a **direct-mapped cache** of size *N* is roughly the same as a **two-way set-associative cache** of size *N/2*.
-5. **Dependability Rule** — Design with **no single point of failure**.
-6. **Watt-Year Rule** — In 2011, the fully burdened cost of **1 Watt per year** in a **Warehouse Scale Computer** in North America (including amortized power and cooling) was about **$2**.
-
-</details>
-
-<br />
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LordMoMA/LordMoMA/output/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LordMoMA/LordMoMA/output/github-contribution-grid-snake.svg">
-    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/LordMoMA/LordMoMA/output/github-contribution-grid-snake-dark.svg" width="100%">
-  </picture>
-</p>
 
 <p align="center">
   <sub>
